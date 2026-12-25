@@ -1,0 +1,14 @@
+{
+  "name": "skillbook",
+  "description": "Shared team skills: shared ways of working across all projects.",
+  "owner": {
+    "name": "abdyas.dev"
+  },
+  "plugins": [
+    {
+      "name": "skillbook",
+      "source": ".",
+      "description": "Shared team skills: shared ways of working across all projects."
+    }
+  ]
+}

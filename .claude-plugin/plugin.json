@@ -1,0 +1,10 @@
+{
+  "name": "skillbook",
+  "version": "0.6.54",
+  "description": "Shared team skills: shared ways of working across all projects (commit-git, ...).",
+  "author": {
+    "name": "abdyas.dev",
+    "url": "https://abdyas.dev"
+  },
+  "license": "MIT"
+}
